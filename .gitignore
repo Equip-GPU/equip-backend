@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+.turbo/
+*.tsbuildinfo
+
+# Test output
+coverage/
+
+# Environment files (only .env.example is committed)
+.env
+.env.*
+!.env.example
+
+# OS and editor files
+.DS_Store
+*.log
+
+# Secrets and credentials (never commit)
+certs/
+*.pem
+*.key
+*.p12
+*.crt
+# Exception: the public Supabase Root 2021 CA certificate (not a secret), needed by hosted API/worker for TLS verify-full.
+!packages/db/ca/supabase-root-2021.crt
+# Encrypted signer keystores must never be inside the repository.
+*.keystore
+keystore/
+
+# Local evidence written by the chain, credit and provider scripts (kept outside version control)
+docs/evidence/
+.local/
+
+# Local chain artefacts and rehearsals are never deployment records.
+# (contracts/ is the equip-contracts submodule; its own .gitignore covers its build output.)
+packages/chain/deployments/*.sandbox.json
+packages/chain/deployments/31337.anvil.json
+.fork-rehearsal/
+
+# Agent instruction files stay local
+CLAUDE.md
+AGENTS.md
+.claude/

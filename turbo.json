@@ -1,0 +1,46 @@
+{
+  "$schema": "https://turborepo.com/schema.json",
+  "globalEnv": [
+    "NODE_ENV",
+    "GEO_BLOCKED_COUNTRIES"
+  ],
+  "tasks": {
+    "build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**"
+      ]
+    },
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "lint": {},
+    "typecheck": {
+      "dependsOn": [
+        "^typecheck"
+      ]
+    },
+    "test": {},
+    "test:db": {
+      "cache": false,
+      "passThroughEnv": [
+        "APP_ENV",
+        "ALLOW_TEST_DB_RESET",
+        "TEST_DATABASE_URL",
+        "DATABASE_URL",
+        "DATABASE_URL_WORKER",
+        "DISPOSABLE_DB_PROJECT_REFS",
+        "PROTECTED_DB_PROJECT_REFS",
+        "ALLOW_DISCARD_TESTNET_ROWS"
+      ]
+    },
+    "test:anvil": {
+      "cache": false
+    }
+  }
+}

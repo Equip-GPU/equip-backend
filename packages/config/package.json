@@ -1,0 +1,29 @@
+{
+  "name": "@equip-gpu/config",
+  "version": "0.1.0",
+  "description": "Shared TypeScript, ESLint and environment configuration for EQUIP packages.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Equip-GPU/equip-backend.git",
+    "directory": "packages/config"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "tsconfig.base.json",
+    "tsconfig.node.json",
+    "eslint.config.mjs"
+  ],
+  "type": "module",
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./tsconfig.node.json": "./tsconfig.node.json",
+    "./eslint": "./eslint.config.mjs"
+  },
+  "devDependencies": {
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.74.0"
+  }
+}

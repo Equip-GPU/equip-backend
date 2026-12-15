@@ -1,0 +1,47 @@
+{
+  "name": "@equip-gpu/chain",
+  "version": "0.1.0",
+  "description": "Chain configuration, contract registry loader, provisional ABIs and EIP-712 OrderPermit typed data, chain reader interfaces and the deterministic SimulatedChain.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Equip-GPU/equip-backend.git",
+    "directory": "packages/chain"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "src",
+    "deployments",
+    "feeds",
+    "!src/**/*.test.ts"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/test-helpers.ts",
+    "./anvil-testing": "./src/anvil-testing.ts",
+    "./abi": "./src/abi/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:anvil": "vitest run --config vitest.anvil.config.mts"
+  },
+  "dependencies": {
+    "@equip-gpu/shared": "workspace:*",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@equip-gpu/config": "workspace:*",
+    "@types/node": "24.19.4",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

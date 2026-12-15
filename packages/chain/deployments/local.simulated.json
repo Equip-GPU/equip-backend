@@ -1,0 +1,12 @@
+{
+  "chainId": 31337,
+  "simulated": true,
+  "note": "LOCAL SIMULATION ONLY. These addresses belong to the in-process SimulatedChain and are not deployed contracts on any network.",
+  "contracts": {
+    "GpuEscrow": { "address": "0x5100000000000000000000000000000000000e5c", "deployedBlock": 0, "abiVersion": "provisional-phase2-1", "verified": false },
+    "PayRouter": { "address": "0x5100000000000000000000000000000000000a01", "deployedBlock": 0, "abiVersion": "provisional-phase2-1", "verified": false },
+    "ProviderRegistry": { "address": "0x5100000000000000000000000000000000000b01", "deployedBlock": 0, "abiVersion": "provisional-phase2-1", "verified": false }
+  },
+  "tokens": { "usdg": { "address": "0x5100000000000000000000000000000000000d06", "decimals": 6, "verified": false } },
+  "treasury": "0x5100000000000000000000000000000000000f01"
+}

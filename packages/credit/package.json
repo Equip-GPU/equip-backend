@@ -1,0 +1,45 @@
+{
+  "name": "@equip-gpu/credit",
+  "version": "0.1.0",
+  "description": "Deferred lending interfaces: read-only credit capability types, disabled and mock adapters, health factor formula.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Equip-GPU/equip-backend.git",
+    "directory": "packages/credit"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "src",
+    "markets",
+    "!src/**/*.test.ts"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./calls": "./src/calls.ts",
+    "./markets/4663.json": "./markets/4663.json"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@equip-gpu/shared": "workspace:*",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@equip-gpu/chain": "workspace:*",
+    "@equip-gpu/config": "workspace:*",
+    "@types/node": "24.19.4",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

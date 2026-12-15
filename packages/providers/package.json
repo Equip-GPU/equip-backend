@@ -1,0 +1,28 @@
+{
+  "name": "@equip-gpu/providers",
+  "version": "0.1.0",
+  "private": true,
+  "description": "GPU provider adapter interface, the mandatory SimulatedProvider and the prepared RunPod adapter (mocked HTTP only).",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@equip-gpu/shared": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@equip-gpu/config": "workspace:*",
+    "@types/node": "24.19.4",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,40 @@
+name: publish-packages
+
+# Publishes @equip-gpu/shared, config, chain and credit to GitHub Packages.
+# Release: bump "version" in the four package.json files to the same value, merge, then push a tag
+# packages-v<version> (for example packages-v0.1.0). equip-web then pins that exact version.
+on:
+  push:
+    tags: ['packages-v*']
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+          registry-url: https://npm.pkg.github.com
+          scope: '@equip-gpu'
+      - name: Install
+        run: pnpm install --frozen-lockfile
+      - name: Tag matches package versions
+        run: |
+          tag="${GITHUB_REF_NAME#packages-v}"
+          for p in shared config chain credit; do
+            v=$(node -p "require('./packages/$p/package.json').version")
+            if [ "$v" != "$tag" ]; then echo "packages/$p is $v, tag is $tag"; exit 1; fi
+          done
+      - name: Test the published packages
+        run: pnpm turbo run lint typecheck test --filter=@equip-gpu/shared --filter=@equip-gpu/config --filter=@equip-gpu/chain --filter=@equip-gpu/credit
+      - name: Publish
+        run: pnpm --filter @equip-gpu/shared --filter @equip-gpu/config --filter @equip-gpu/chain --filter @equip-gpu/credit publish --no-git-checks
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

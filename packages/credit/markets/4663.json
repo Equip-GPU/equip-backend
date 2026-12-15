@@ -1,0 +1,17 @@
+{
+  "chainId": 4663,
+  "morpho": "0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010",
+  "loanToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+  "source": "docs/evidence/phase-4/internal-review/morpho-markets-4663.md; idToMarketParams re-read on-chain 2026-12-06 block 130921982",
+  "note": "Whitelist per market ID with every parameter pinned. A changed oracle, IRM or LLTV is a different market and needs a new review. ANT/USDG 0xe4d2...dc06 is excluded (DEX oracle, M-F-04).",
+  "markets": [
+    { "id": "0x7508bd22c3b5623163666c34ef911c0bc36e36b4fce1a9093b7f22237e9016b0", "symbol": "QQQ", "collateralToken": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68", "collateralDecimals": 18, "oracle": "0xb245B8073Ff100341b53458231e706B678a8AcF8", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "770000000000000000" },
+    { "id": "0xf5ff7d546af5e72f3912d2aa723088fd0bf66fddc158714995637714d9db6e4c", "symbol": "NVDA", "collateralToken": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC", "collateralDecimals": 18, "oracle": "0x37CF511fA79B8446f1C23D6a81Df117F28240bE0", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "625000000000000000" },
+    { "id": "0xeb1739b2a69dd22a4285d366a06698a01018b37c24d2994fefe19cc72f313613", "symbol": "SPY", "collateralToken": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C", "collateralDecimals": 18, "oracle": "0xae67AE490E82F186F34977Cb6ed117b2585ECf6F", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "770000000000000000" },
+    { "id": "0x8b16891f032a93b771347c9cb470a780e6699dd701553d3402aa3cdba6189c3e", "symbol": "NVDA", "collateralToken": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC", "collateralDecimals": 18, "oracle": "0xED29D310cfa91778A5850538DA28ed42234Cb78c", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "625000000000000000" },
+    { "id": "0xdeb4782d012d5fd3b24962538c2f6559049d70bda4dabd2e4212dacb96c28d45", "symbol": "AAPL", "collateralToken": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9", "collateralDecimals": 18, "oracle": "0xD625d488D552775D2867194C618B945E5dDfE097", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "625000000000000000" },
+    { "id": "0x7fa81b10e5d21b2e4c571f862442bc11aff2ed14f02335868d0ff933fd40d0ba", "symbol": "GOOGL", "collateralToken": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3", "collateralDecimals": 18, "oracle": "0x12Ec3474D1e321e0aAB065278B97FBC7eDa5F424", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "625000000000000000" },
+    { "id": "0x7408b08b03e05ffd2d21c797489a0e77a28e4bb36acb4e827c69e805d06272b4", "symbol": "GOOGL", "collateralToken": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3", "collateralDecimals": 18, "oracle": "0x75e5f0E2Fa72E6633371868EC62Ddeaf534914D0", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "770000000000000000" },
+    { "id": "0x9b4b47cdf7e295341c6c6cdfd3efb9805c4a5b3d580dba0c0c39d3a4232b297b", "symbol": "SPCX", "collateralToken": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa", "collateralDecimals": 18, "oracle": "0x872F9D8955B34e841227a92dE755cd63042Ab7A5", "irm": "0x2BD3d5965B26B51814AC95127B2b80dD6CcC0fa1", "lltv": "625000000000000000" }
+  ]
+}

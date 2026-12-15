@@ -1,0 +1,44 @@
+{
+  "name": "@equip-gpu/shared",
+  "version": "0.1.0",
+  "description": "Shared domain types, Zod schemas, money math, formatters, calculators and service interfaces for EQUIP.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Equip-GPU/equip-backend.git",
+    "directory": "packages/shared"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "src",
+    "!src/**/*.test.ts"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./fixtures": "./src/fixtures/index.ts",
+    "./schemas": "./src/schemas/index.ts",
+    "./api": "./src/api/index.ts",
+    "./state": "./src/state/index.ts",
+    "./billing": "./src/billing/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@equip-gpu/config": "workspace:*",
+    "eslint": "9.39.5",
+    "typescript-eslint": "8.74.0",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2",
+    "@types/node": "24.19.4"
+  }
+}

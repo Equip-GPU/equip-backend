@@ -1,0 +1,91 @@
+{
+  "chainId": 4663,
+  "source": "Chainlink reference data directory (https://reference-data-directory.vercel.app/feeds-robinhood-mainnet.json, linked from docs.robinhood.com/chain/oracles-and-price-feeds) plus read-only eth_call (decimals, description, latestRoundData): USDG/ETH 2026-12-02 (docs/evidence/phase-3/oracle-feeds-4663.json), stock feeds 2026-12-06 (docs/evidence/phase-4/internal-review/stock-feeds-4663.json)",
+  "note": "Verified feed list for PRICE_FEED_MODE=chainlink. Stock feeds are a price-impact reference for 0x quotes only; PayRouter minUsdgOut stays binding. A token is priced only when equip.tokens.price_feed equals the proxy below. 24/7 feeds are used where Chainlink publishes one (NVDA, GOOGL, TSLA); the others follow US equity hours (24/5) and refresh at least every heartbeat.",
+  "feeds": [
+    {
+      "pair": "USDG/USD",
+      "proxy": "0x61B7e5650328764B076A108EFF5fa7282a1B9aD2",
+      "decimals": 8,
+      "heartbeatSeconds": 86400
+    },
+    {
+      "pair": "ETH/USD",
+      "proxy": "0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9",
+      "decimals": 8,
+      "heartbeatSeconds": 86400
+    },
+    {
+      "pair": "ANT / USD",
+      "proxy": "0x2CE18e8D24018b6d25FD8d920FB4A9915f3a233f",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0xbbB6c29bCc3a1028A2B54310DF73F4F7A3bcB373",
+      "description": "ANT / USD",
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "pair": "Robinhood NVDA (24/7)",
+      "proxy": "0x321A36e441DfBadA01Aa6f9884F14a344E133D1F",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0xd0601CE157Db5bdC3162BbaC2a2C8aF5320D9EEC",
+      "description": "Robinhood NVDA (24/7)",
+      "marketHours": "24/7"
+    },
+    {
+      "pair": "Robinhood AAPL / USD",
+      "proxy": "0x6B22A786bAa607d76728168703a39Ea9C99f2cD0",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0xaF3D76f1834A1d425780943C99Ea8A608f8a93f9",
+      "description": "Robinhood AAPL / USD",
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "pair": "Robinhood GOOGL (24/7)",
+      "proxy": "0x53e040D2C8c9278cBc4b702328aC652068a0E063",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0x2e0847E8910a9732eB3fb1bb4b70a580ADAD4FE3",
+      "description": "Robinhood GOOGL (24/7)",
+      "marketHours": "24/7"
+    },
+    {
+      "pair": "Robinhood QQQ / USD",
+      "proxy": "0x80901d846d5D7B030F26B480776EE3b29374C2ae",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0xD5f3879160bc7c32ebb4dC785F8a4F505888de68",
+      "description": "Robinhood QQQ / USD",
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "pair": "Robinhood SPY / USD",
+      "proxy": "0x319724394D3A0e3669269846abE664Cd621f9f6A",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0x117cc2133c37B721F49dE2A7a74833232B3B4C0C",
+      "description": "RHSPY / USD",
+      "marketHours": "us_equities_24/5"
+    },
+    {
+      "pair": "Robinhood TSLA (24/7)",
+      "proxy": "0x39eDf5ef54150A30d2C4F1b982FbB8f93050BC37",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "description": "Robinhood TSLA (24/7)",
+      "marketHours": "24/7"
+    },
+    {
+      "pair": "Robinhood SPCX / USD",
+      "proxy": "0xB265810950ba6c5C0Ff821c9963014a56fD8Bffb",
+      "decimals": 8,
+      "heartbeatSeconds": 86400,
+      "token": "0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+      "description": "Robinhood SPCX / USD",
+      "marketHours": "us_equities_24/5"
+    }
+  ]
+}

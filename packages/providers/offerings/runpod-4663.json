@@ -1,0 +1,62 @@
+[
+  {
+    "offeringRef": "runpod-rtx2000ada-secure",
+    "gpuTypeId": "NVIDIA RTX 2000 Ada Generation",
+    "gpuModel": "RTX 2000 Ada",
+    "vramGb": 16,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04",
+    "diskGb": 20,
+    "capacityUnits": 1
+  },
+  {
+    "offeringRef": "runpod-rtxpro4000-secure",
+    "gpuTypeId": "NVIDIA RTX PRO 4000 Blackwell",
+    "gpuModel": "RTX PRO 4000",
+    "vramGb": 24,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "diskGb": 20,
+    "capacityUnits": 1
+  },
+  {
+    "offeringRef": "runpod-a40-secure",
+    "gpuTypeId": "NVIDIA A40",
+    "gpuModel": "A40",
+    "vramGb": 48,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04",
+    "diskGb": 20,
+    "capacityUnits": 1
+  },
+  {
+    "offeringRef": "runpod-l4-secure",
+    "gpuTypeId": "NVIDIA L4",
+    "gpuModel": "L4",
+    "vramGb": 24,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04",
+    "diskGb": 20,
+    "capacityUnits": 1
+  },
+  {
+    "offeringRef": "runpod-rtxa6000-secure",
+    "gpuTypeId": "NVIDIA RTX A6000",
+    "gpuModel": "RTX A6000",
+    "vramGb": 48,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:2.4.0-py3.11-cuda12.4.1-devel-ubuntu22.04",
+    "diskGb": 20,
+    "capacityUnits": 1
+  },
+  {
+    "offeringRef": "runpod-rtxpro4500-secure",
+    "gpuTypeId": "NVIDIA RTX PRO 4500 Blackwell",
+    "gpuModel": "RTX PRO 4500",
+    "vramGb": 32,
+    "cloud": "SECURE",
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "diskGb": 20,
+    "capacityUnits": 1
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "name": "@equip-gpu/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Server-side shared runtime for the API and the worker: environment validation, logging, errors, durable queue and DB-backed domain services.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:db": "vitest run --config vitest.db.config.mts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-kms": "3.1178.0",
+    "@equip-gpu/chain": "workspace:*",
+    "@equip-gpu/credit": "workspace:*",
+    "@equip-gpu/crypto": "workspace:*",
+    "@equip-gpu/db": "workspace:*",
+    "@equip-gpu/providers": "workspace:*",
+    "@equip-gpu/shared": "workspace:*",
+    "@equip-gpu/swap": "workspace:*",
+    "drizzle-orm": "0.45.4",
+    "pg": "8.23.1",
+    "pino": "10.4.0",
+    "viem": "2.58.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@equip-gpu/config": "workspace:*",
+    "@types/node": "24.19.4",
+    "@types/pg": "8.23.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,35 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - uses: foundry-rs/foundry-toolchain@v1
+      - name: Install
+        run: pnpm install --frozen-lockfile
+      - name: Lint, typecheck, unit tests, build
+        run: pnpm turbo run lint typecheck test build
+      - name: Environment template coverage
+        run: pnpm env:check
+      - name: Contracts build (submodule)
+        run: cd contracts && forge soldeer install && forge build
+      - name: ABI parity with the contracts submodule
+        run: pnpm chain:abi:check
+      - name: Anvil integration tests
+        run: pnpm test:anvil

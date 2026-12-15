@@ -1,0 +1,10 @@
+{
+  "extends": "@equip-gpu/config/tsconfig.node.json",
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "scripts/**/*.ts",
+    "*.mts",
+    "*.ts"
+  ]
+}
