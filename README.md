@@ -2,7 +2,7 @@
   <img src=".github/assets/logo-equip.png" alt="EQUIP logo" width="112" height="112" />
 </p>
 
-<h1 align="center">equip-backend</h1>
+<h1 align="center">Equip Backend</h1>
 
 <p align="center">
   <b>AI equity in, GPU power out.</b><br />
@@ -13,8 +13,8 @@
   <a href="https://equipgpu.com">Website</a> ·
   <a href="https://equipgpu.com/docs">Docs</a> ·
   <a href="https://x.com/EquipGPU">X</a> ·
-  <a href="https://github.com/Equip-GPU/equip-contracts">equip-contracts</a> ·
-  <a href="https://github.com/Equip-GPU/equip-web">equip-web</a>
+  <a href="https://github.com/Equip-GPU/equip-contracts">Equip Contracts</a> ·
+  <a href="https://github.com/Equip-GPU/equip-web">Equip Web</a>
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 EQUIP is a GPU compute marketplace on Robinhood Chain. Buyers pay in USDG, with a tokenized stock swapped to USDG at
 checkout, or with USDG borrowed on Morpho from their own wallet. The money sits in an on-chain escrow
-([`equip-contracts`](https://github.com/Equip-GPU/equip-contracts)); this repository runs everything around it:
+([Equip Contracts](https://github.com/Equip-GPU/equip-contracts)); this repository runs everything around it:
 
 - the **API** prices orders, reserves capacity, signs one-time order permits and serves the web app;
 - the **worker** watches the chain, starts the GPU instance with the buyer's SSH key, confirms the start on-chain,
@@ -46,7 +46,7 @@ Buyers sign every payment in their own wallet. The backend never holds buyer fun
 
 ```mermaid
 flowchart TB
-    subgraph Client[Browser · equip-web]
+    subgraph Client[Browser · Equip Web]
         UI[Next.js app]
         W[(Buyer wallet)]
     end
@@ -150,7 +150,7 @@ with backoff, dead letters):
 | `packages/crypto` | SSH public key validation and access-key commitment |
 
 The four published packages go to GitHub Packages as `@equip-gpu/*` and are consumed by
-[`equip-web`](https://github.com/Equip-GPU/equip-web).
+[Equip Web](https://github.com/Equip-GPU/equip-web).
 
 ## Security model
 
@@ -201,7 +201,7 @@ labeled `test` whose project is explicitly allowlisted; production migrations ne
 
 ### Chain tooling
 
-`contracts/` is the [`equip-contracts`](https://github.com/Equip-GPU/equip-contracts) submodule. With
+`contracts/` is the [Equip Contracts](https://github.com/Equip-GPU/equip-contracts) submodule. With
 [Foundry](https://book.getfoundry.sh/) installed:
 
 ```bash
@@ -220,8 +220,8 @@ released by pushing a `packages-v<version>` tag after bumping the four package v
 
 | Repository | Contents |
 |---|---|
-| [`equip-contracts`](https://github.com/Equip-GPU/equip-contracts) | `GpuEscrow`, `PayRouter`, `ProviderRegistry`, deployments |
-| [`equip-web`](https://github.com/Equip-GPU/equip-web) | Web app at [equipgpu.com](https://equipgpu.com) |
+| [Equip Contracts](https://github.com/Equip-GPU/equip-contracts) | `GpuEscrow`, `PayRouter`, `ProviderRegistry`, deployments |
+| [Equip Web](https://github.com/Equip-GPU/equip-web) | Web app at [equipgpu.com](https://equipgpu.com) |
 
 ## Risk
 
